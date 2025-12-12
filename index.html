@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Snake</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="main-container">
+        <h1 class="title">NEON SNAKE</h1>
+        
+        <div class="score-board">
+            SCORE: <span id="score">0</span>
+        </div>
+
+        <div class="game-wrapper">
+            <canvas id="gameCanvas" width="400" height="400"></canvas>
+            
+            <div id="startScreen" class="overlay-screen">
+                <h2>READY?</h2>
+                <p>กดปุ่มเพื่อเริ่มเกม</p>
+                <div class="menu-buttons">
+                    <button id="startBtn" class="btn-action">START GAME</button>
+                    <button id="creditsBtn" class="btn-action btn-secondary">CREDITS</button>
+                </div>
+            </div>
+
+            <div id="creditsScreen" class="overlay-screen hidden">
+                <h2>DEV TEAM</h2>
+                <div class="credits-content">
+                    <p style="margin-bottom: 15px; font-size: 0.8rem;">Created by</p>
+                    
+                    <p class="dev-name">ด.ช.ธรรมนูญ สนิทพันธ์ ชั้น ม.2/2 เลขที่ 5</p>
+                    
+                    <p class="dev-name">ด.ช.กฤษฎา เกลียวทอง ชั้น ม.2/8 เลขที่ 8</p>
+
+                    <p class="tech-stack" style="margin-top: 20px;">HTML5 • CSS3 • JS</p>
+                </div>
+                <button id="backBtn" class="btn-action btn-secondary">BACK</button>
+            </div>
+
+            <div id="gameOverScreen" class="overlay-screen hidden">
+                <h2>GAME OVER</h2>
+                <p>Score: <span id="finalScore">0</span></p>
+                <button id="restartBtn" class="btn-action">TRY AGAIN</button>
+            </div>
+        </div>
+
+        <div class="controls">
+            <div class="row">
+                <button class="d-pad" id="btnUp">▲</button>
+            </div>
+            <div class="row">
+                <button class="d-pad" id="btnLeft">◀</button>
+                <button class="d-pad" id="btnDown">▼</button>
+                <button class="d-pad" id="btnRight">▶</button>
+            </div>
+        </div>
+        
+        <p class="instruction">ใช้ปุ่ม W A S D หรือ ลูกศร เพื่อเล่น</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
